@@ -6,3 +6,6 @@
 .idea/
 .vscode/
 .zed/
+
+# Backups of .env, which hold secrets
+.env.bak*
